@@ -10,8 +10,8 @@ Demonstração de automação de cadastro de produtos a partir de uma planilha C
 
 ## Preparação
 ```bash
-git clone https://github.com/EArtus/Automacao_tarefas.git
-cd Automacao_tarefas
+git clone https://github.com/EArtus/python-task-automation.git
+cd python-task-automation
 python -m pip install -r requirements.txt
 ```
 Antes de executar, revise a URL, as coordenadas, o layout da tela e a base de teste. Utilize somente um ambiente autorizado de demonstração; não automatize o cadastro em produção sem testes e autorização. Para parar a execução, mova o mouse para um canto da tela (fail-safe padrão do PyAutoGUI).
