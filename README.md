@@ -1,28 +1,24 @@
-# 🤖 Automação de Tarefas com Python
+# Automação de tarefas com Python
 
-Este projeto demonstra como automatizar tarefas repetitivas utilizando **Python**, com as bibliotecas **PyAutoGUI** e **pandas**.
+Demonstração de automação de cadastro de produtos a partir de uma planilha CSV, usando PyAutoGUI e pandas. O script opera mouse e teclado por coordenadas de tela; não é uma integração via API.
 
-O código realiza ações como:
+## Arquivos
+- `codigo.py`: fluxo de cadastramento.
+- `pegar_posicao.py`: auxílio para identificar coordenadas.
+- `produtos.csv`: base de exemplo.
+- `requirements.txt`: dependências.
 
-- Abertura de programas e sites.
-- Preenchimento automático de formulários.
-- Leitura de dados a partir de uma base `.csv`.
-- Execução de cliques, digitação e navegação por teclas.
+## Preparação
+```bash
+git clone https://github.com/EArtus/Automacao_tarefas.git
+cd Automacao_tarefas
+python -m pip install -r requirements.txt
+```
+Antes de executar, revise a URL, as coordenadas, o layout da tela e a base de teste. Utilize somente um ambiente autorizado de demonstração; não automatize o cadastro em produção sem testes e autorização. Para parar a execução, mova o mouse para um canto da tela (fail-safe padrão do PyAutoGUI).
 
----
+## Validação sugerida
+Teste inicialmente uma única linha do CSV, confirme os campos preenchidos e valide o resultado antes de ampliar o lote.
 
-## 💡 Objetivo
 
-Automatizar o cadastro de produtos em um sistema online, reduzindo o trabalho manual. A estrutura pode ser adaptada para **qualquer processo repetitivo** em **qualquer sistema** que utilize uma interface gráfica.
-
----
-
-## 🔧 Tecnologias utilizadas
-
-- **Python**
-- **PyAutoGUI** – Automação de mouse e teclado
-- **pandas** – Leitura de dados estruturados
-
----
-
-Este é um exemplo prático de como a automação pode aumentar a produtividade e eliminar tarefas manuais simples.
+## Status
+Projeto de estudo/portfólio, sem garantia de uso em produção. A execução ponta a ponta precisa ser validada no ambiente indicado. Use dados fictícios nos testes.
